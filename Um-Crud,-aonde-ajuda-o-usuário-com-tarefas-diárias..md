@@ -1,0 +1,2 @@
+Um Crud em PHP aonde o usuário consegue cadastrar suas tarefas, logo ao cadastrar entra como tarefa pendente, podendo também classifica-la como finalizada, editar a própria e enfim deletá-la. 
+Assim conseguem acompanhar todos seus afazeres durante o dia a dia e nunca mais esquecer seus compromissos!
